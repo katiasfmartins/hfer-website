@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>HFER Solutions & Technology</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
@@ -12,114 +15,175 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, Helvetica, sans-serif;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
-background:#111827;
+background:#0B1220;
 color:white;
 }
 
 header{
 position:fixed;
-width:100%;
 top:0;
 left:0;
-background:rgba(0,0,0,0.8);
-backdrop-filter:blur(10px);
-padding:20px 50px;
+width:100%;
+background:rgba(11,18,32,0.95);
+backdrop-filter:blur(12px);
+padding:20px 8%;
 display:flex;
 justify-content:space-between;
 align-items:center;
 z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.1);
 }
 
 .logo{
-font-size:28px;
-font-weight:bold;
-color:#f5c542;
+font-size:30px;
+font-weight:800;
+color:#38BDF8;
 }
 
 nav a{
 color:white;
 text-decoration:none;
 margin-left:25px;
-transition:.3s;
+font-size:15px;
+transition:0.3s;
 }
 
 nav a:hover{
-color:#f5c542;
+color:#38BDF8;
 }
 
 .hero{
 height:100vh;
 display:flex;
-flex-direction:column;
 justify-content:center;
 align-items:center;
 text-align:center;
-padding:20px;
+padding:0 10%;
 background:
-linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
-url('https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1600&q=80');
+linear-gradient(rgba(11,18,32,.90),rgba(11,18,32,.95)),
+url('https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1800&q=80');
 background-size:cover;
 background-position:center;
 }
 
+.hero-content{
+max-width:1100px;
+}
+
+.hero span{
+color:#38BDF8;
+font-weight:600;
+letter-spacing:3px;
+}
+
 .hero h1{
-font-size:4rem;
-max-width:1000px;
+font-size:72px;
+line-height:1.1;
+margin:20px 0;
 }
 
 .hero p{
-margin-top:20px;
-font-size:1.3rem;
-max-width:800px;
+font-size:20px;
+color:#CBD5E1;
+margin-bottom:40px;
 }
 
 .btn{
 display:inline-block;
-margin-top:30px;
 padding:15px 35px;
-background:#f5c542;
-color:#111;
+background:#2563EB;
+color:white;
 text-decoration:none;
-font-weight:bold;
-border-radius:5px;
+border-radius:8px;
+font-weight:600;
+transition:.3s;
 }
 
-.section{
+.btn:hover{
+background:#1D4ED8;
+}
+
+section{
 padding:100px 10%;
 }
 
-.section h2{
+.section-title{
+font-size:42px;
 text-align:center;
-margin-bottom:50px;
-font-size:2.5rem;
-color:#f5c542;
+margin-bottom:60px;
+color:#38BDF8;
+}
+
+.about{
+text-align:center;
+max-width:1100px;
+margin:auto;
+font-size:18px;
+line-height:1.9;
+color:#CBD5E1;
 }
 
 .cards{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
 }
 
 .card{
-background:#1f2937;
+background:#111827;
 padding:30px;
-border-radius:10px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.08);
 transition:.3s;
 }
 
 .card:hover{
-transform:translateY(-10px);
+transform:translateY(-8px);
+border-color:#38BDF8;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#38BDF8;
+}
+
+.card p{
+color:#CBD5E1;
+}
+
+.clientes{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.cliente{
+background:#111827;
+padding:25px 40px;
+border-radius:10px;
+font-weight:600;
+}
+
+.contato{
+text-align:center;
+}
+
+.contato p{
+margin:15px 0;
+font-size:18px;
 }
 
 footer{
-background:black;
-padding:50px;
+background:#020617;
+padding:40px;
 text-align:center;
+color:#94A3B8;
 }
 
 .whatsapp{
@@ -127,11 +191,27 @@ position:fixed;
 bottom:20px;
 right:20px;
 background:#25D366;
-color:white;
-padding:15px 20px;
+padding:15px 22px;
 border-radius:50px;
+color:white;
 text-decoration:none;
-font-weight:bold;
+font-weight:700;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:32px;
+}
+
 }
 
 </style>
@@ -142,24 +222,26 @@ font-weight:bold;
 
 <header>
 
-<div class="logo">
-HFER
-</div>
+<div class="logo">HFER</div>
 
 <nav>
-<a href="#">Home</a>
-<a href="#">Sobre</a>
-<a href="#">Serviços</a>
-<a href="#">Projetos</a>
-<a href="#">Contato</a>
+<a href="#home">Home</a>
+<a href="#sobre">Sobre</a>
+<a href="#servicos">Serviços</a>
+<a href="#tecnologias">Tecnologias</a>
+<a href="#contato">Contato</a>
 </nav>
 
 </header>
 
-<section class="hero">
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<span>ENGENHARIA • TECNOLOGIA • INOVAÇÃO</span>
 
 <h1>
-Transformando a Engenharia Ferroviária com Tecnologia e Inovação
+Transformando a Engenharia Ferroviária com Tecnologia
 </h1>
 
 <p>
@@ -168,25 +250,33 @@ projetos elétricos e eletrônicos, consultoria em material rodante
 e novas tecnologias para o setor ferroviário.
 </p>
 
-<a href="#" class="btn">
+<a href="#contato" class="btn">
 Solicitar Orçamento
 </a>
 
-</section>
-
-<section class="section">
-
-<h2>Sobre a HFER</h2>
-
-<p style="text-align:center;max-width:1000px;margin:auto;font-size:18px;">
-Fundada em 2018, a HFER Solutions & Technology atua no desenvolvimento de soluções tecnológicas para o setor ferroviário, oferecendo engenharia especializada, fornecimento de equipamentos, consultorias técnicas e desenvolvimento de novas tecnologias para material rodante.
-</p>
+</div>
 
 </section>
 
-<section class="section">
+<section id="sobre">
 
-<h2>Serviços</h2>
+<h2 class="section-title">Sobre a HFER</h2>
+
+<div class="about">
+
+A HFER Solutions & Technology foi fundada em 2018 e atua no desenvolvimento
+de soluções tecnológicas para o setor ferroviário. Nossa empresa oferece
+engenharia especializada, fornecimento de equipamentos ferroviários,
+consultorias técnicas, projetos elétricos e eletrônicos e desenvolvimento
+de novas tecnologias para material rodante.
+
+</div>
+
+</section>
+
+<section id="servicos">
+
+<h2 class="section-title">Serviços</h2>
 
 <div class="cards">
 
@@ -197,18 +287,90 @@ Fundada em 2018, a HFER Solutions & Technology atua no desenvolvimento de soluç
 
 <div class="card">
 <h3>Projetos Elétricos</h3>
-<p>Projetos elétricos e eletrônicos para sistemas embarcados.</p>
+<p>Elaboração de projetos elétricos e eletrônicos para material rodante.</p>
 </div>
 
 <div class="card">
 <h3>Consultoria</h3>
-<p>Consultorias especializadas em material rodante.</p>
+<p>Consultorias técnicas especializadas para operações ferroviárias.</p>
 </div>
 
 <div class="card">
-<h3>Engenharia</h3>
-<p>Soluções completas de engenharia ferroviária.</p>
+<h3>Engenharia Ferroviária</h3>
+<p>Soluções completas para modernização e melhoria de sistemas ferroviários.</p>
 </div>
+
+<div class="card">
+<h3>Comissionamento</h3>
+<p>Consultoria em comissionamento de equipamentos embarcados.</p>
+</div>
+
+<div class="card">
+<h3>Análise de Ocorrências</h3>
+<p>Análise técnica e investigação de ocorrências ferroviárias.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="tecnologias">
+
+<h2 class="section-title">Tecnologias Desenvolvidas</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Driver Filtro VAC</h3>
+<p>Solução para sistemas de iluminação LED ferroviária.</p>
+</div>
+
+<div class="card">
+<h3>Driver VDC/VAC</h3>
+<p>Tecnologia para alimentação e controle de sistemas LED.</p>
+</div>
+
+<div class="card">
+<h3>Tampas Acrílicas</h3>
+<p>Tampas para caixas de extintores desenvolvidas para aplicações ferroviárias.</p>
+</div>
+
+<div class="card">
+<h3>Soluções Sob Medida</h3>
+<p>Desenvolvimento de novas tecnologias conforme necessidade do cliente.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Clientes</h2>
+
+<div class="clientes">
+
+<div class="cliente">Motiva</div>
+
+<div class="cliente">Linha 4 - Metrô SP</div>
+
+<div class="cliente">Linha 5 - Metrô SP</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 class="section-title">Contato</h2>
+
+<div class="contato">
+
+<p>📍 Alphaville - Barueri/SP</p>
+
+<p>📞 (11) 99282-5298</p>
+
+<p>📧 comercial@hfersolutech.com</p>
 
 </div>
 
@@ -216,23 +378,16 @@ Fundada em 2018, a HFER Solutions & Technology atua no desenvolvimento de soluç
 
 <footer>
 
-<h3>HFER Solutions & Technology LTDA</h3>
-
-<br>
-
-<p>📍 Alphaville - Barueri/SP</p>
-
-<p>📧 comercial@hfersolutech.com</p>
-
-<p>📞 (11) 99282-5298</p>
+HFER Solutions & Technology LTDA © 2025
 
 </footer>
 
-<a class="whatsapp"
+<a
+class="whatsapp"
 href="https://wa.me/5511992825298"
 target="_blank">
 WhatsApp
 </a>
 
 </body>
-</html>
+</html> 
