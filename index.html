@@ -1,17 +1,238 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HFER Solutions & Technology</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HFER Solutions & Technology</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#111827;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(10px);
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#f5c542;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#f5c542;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:4rem;
+max-width:1000px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.3rem;
+max-width:800px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#f5c542;
+color:#111;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+.section{
+padding:100px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:50px;
+font-size:2.5rem;
+color:#f5c542;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1f2937;
+padding:30px;
+border-radius:10px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+footer{
+background:black;
+padding:50px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
 </head>
+
 <body>
 
-    <h1>HFER Solutions & Technology</h1>
+<header>
 
-    <p>
-        Transformando a Engenharia Ferroviária com Tecnologia e Inovação
-    </p>
+<div class="logo">
+HFER
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Sobre</a>
+<a href="#">Serviços</a>
+<a href="#">Projetos</a>
+<a href="#">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+Transformando a Engenharia Ferroviária com Tecnologia e Inovação
+</h1>
+
+<p>
+Especialistas em desenvolvimento de equipamentos ferroviários,
+projetos elétricos e eletrônicos, consultoria em material rodante
+e novas tecnologias para o setor ferroviário.
+</p>
+
+<a href="#" class="btn">
+Solicitar Orçamento
+</a>
+
+</section>
+
+<section class="section">
+
+<h2>Sobre a HFER</h2>
+
+<p style="text-align:center;max-width:1000px;margin:auto;font-size:18px;">
+Fundada em 2018, a HFER Solutions & Technology atua no desenvolvimento de soluções tecnológicas para o setor ferroviário, oferecendo engenharia especializada, fornecimento de equipamentos, consultorias técnicas e desenvolvimento de novas tecnologias para material rodante.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Equipamentos Ferroviários</h3>
+<p>Desenvolvimento e fornecimento de equipamentos para aplicação ferroviária.</p>
+</div>
+
+<div class="card">
+<h3>Projetos Elétricos</h3>
+<p>Projetos elétricos e eletrônicos para sistemas embarcados.</p>
+</div>
+
+<div class="card">
+<h3>Consultoria</h3>
+<p>Consultorias especializadas em material rodante.</p>
+</div>
+
+<div class="card">
+<h3>Engenharia</h3>
+<p>Soluções completas de engenharia ferroviária.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>HFER Solutions & Technology LTDA</h3>
+
+<br>
+
+<p>📍 Alphaville - Barueri/SP</p>
+
+<p>📧 comercial@hfersolutech.com</p>
+
+<p>📞 (11) 99282-5298</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/5511992825298"
+target="_blank">
+WhatsApp
+</a>
 
 </body>
 </html>
